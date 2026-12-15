@@ -6,7 +6,7 @@ public abstract class Food  implements Discountable { //абстрактный �
     protected double price; // переменная
     protected boolean isVegetarian; // переменная
 
-    public Food(int amount, double price, boolean b) { // конструктор
+    protected Food(int amount, double price, boolean b) { // конструктор
        this.amount = amount; // сохраняет кол-во в поле amount
        this.price = price; // сохраняет кол-во в поле
        this.isVegetarian = b; // сохранение признака

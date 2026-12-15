@@ -1,17 +1,13 @@
 package service;
 
 import model.Food;
-import model.Meat;
-import model.Apple;
-
-import static model.constants.Colour.Red;
 
 public class ShoppingCart {
-  private Food[] food = {
-            new Meat(5, 100), new Apple(10, 200, Red)
-    };
+  private final Food[] food;
+
 
     public ShoppingCart(Food[] food) { // конструктор
+
         this.food = food;
     }
 

@@ -3,24 +3,24 @@ import model.Food;
 import model.Meat;
 import service.ShoppingCart;
 
-import static model.constants.Colour.Green;
-import static model.constants.Colour.Red;
+import static model.constants.constants.Colour.GREEN;
+import static model.constants.constants.Colour.RED;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
     Meat meat = new Meat(5, 100);
-    Apple apple = new Apple(10, 50, Red);
-    Apple apple1 = new Apple(8, 60, Green);
+    Apple apple = new Apple(10, 50, RED);
+    Apple greenApple = new Apple(8, 60, GREEN);
 
-        Food[] food = {meat, apple, apple1};
+        Food[] food = {meat, apple, greenApple};
 
         ShoppingCart shoppingCart = new ShoppingCart(food);
 
-        System.out.println(shoppingCart.getTotalPrice());
-        System.out.println(shoppingCart.getTotalPriceWithDiscount());
-        System.out.println(shoppingCart.calculateTotalPriceVegatarianFood());
+        System.out.printf("%.2f%n", shoppingCart.getTotalPrice());
+        System.out.printf("%.2f%n", shoppingCart.getTotalPriceWithDiscount());
+        System.out.printf("%.2f%n", shoppingCart.calculateTotalPriceVegatarianFood());
     }
 
 }
